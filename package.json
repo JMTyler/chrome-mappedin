@@ -18,7 +18,7 @@
     "pico-flux": "stolksdorf/pico-flux#contracts",
     "react": "^16.8.6",
     "react-dom": "^16.8.6",
-    "vitreum": "^5.6.2"
+    "vitreum": "^5.8.2"
   },
   "vitreum": {
     "static": true,
